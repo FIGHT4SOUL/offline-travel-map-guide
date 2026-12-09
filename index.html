@@ -10,11 +10,22 @@
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI","Malgun Gothic",sans-serif;line-height:1.7;word-break:keep-all}a{color:var(--green);text-underline-offset:3px}button,a,summary{touch-action:manipulation}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #d7a444;outline-offset:4px}header{padding:18px max(20px,calc((100vw - 760px)/2));background:#132e29;color:#e6f1e6;display:flex;align-items:center;justify-content:space-between;font-size:14px;letter-spacing:.06em}header strong{color:var(--lime);letter-spacing:.15em}main{max-width:800px;padding:0 20px 60px;margin:auto}.hero{position:relative;overflow:hidden;margin:24px 0 28px;padding:28px;border-radius:24px;background:#183d34;color:#fff}.hero .eyebrow{color:var(--lime);font-size:13px;font-weight:700;letter-spacing:.12em}.hero h1{font-size:clamp(32px,6vw,52px);line-height:1.18;letter-spacing:-.055em;margin:12px 0 14px}.hero p{color:#d7e7db;margin:0;font-size:16px;max-width:470px}.hero-photo{display:block;width:100%;height:auto;border-radius:14px;margin:20px 0 3px;object-fit:cover}.hero .photo-credit{margin:0;font-size:12px;color:#afc8b9;text-align:right;max-width:none}.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.tools span{border:1px solid #6e9484;padding:4px 11px;border-radius:99px;color:#e0eee4;font-size:13px}.note{border:1px solid var(--line);background:white;border-radius:14px;padding:15px 18px;margin:16px 0}.note strong{color:var(--green)}.steps{display:grid;gap:13px}.step{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px 23px;position:relative}.step-title{display:flex;gap:12px;align-items:center;margin-bottom:8px}.num{height:34px;min-width:34px;display:grid;place-items:center;border-radius:10px;background:#e8f2e7;color:#286b51;font-size:15px;font-weight:800}.step h2{font-size:21px;line-height:1.3;margin:0;letter-spacing:-.035em}.step p{margin:7px 0}.step ol,.step ul{margin:10px 0 2px;padding-left:22px}.step li{margin:5px 0}.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.linkbtn,button{font:inherit;font-size:14px;font-weight:750;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 14px;border-radius:9px;border:1px solid #b9d3c6;background:#edf6ef;text-decoration:none;color:#165c46;cursor:pointer}.primary{background:#176f56;color:#fff;border:1px solid #176f56}.featured{border:1.5px solid #589981}.prompt{border-radius:12px;overflow:hidden;border:1px solid #c6ded0;margin:16px 0 12px;background:#f4f8f5}.prompt-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 12px;background:#e3efe6}.prompt-head strong{font-size:14px}.prompt-text{white-space:pre-wrap;overflow-wrap:anywhere;word-break:normal;padding:16px;font-size:15px;line-height:1.75;margin:0;font-family:inherit;color:#203d34}.micro{color:var(--muted);font-size:14px}.callout{padding:12px 14px;border-left:3px solid #ba8c39;background:#fff8e9;border-radius:4px 10px 10px 4px;margin:14px 0 0;font-size:15px}.os{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0}.os div{background:#f0f6f0;border-radius:10px;padding:12px;font-size:15px}.os strong{display:block;margin-bottom:3px}details{border-top:1px solid var(--line);margin-top:14px;padding-top:10px}summary{font-size:15px;font-weight:750;cursor:pointer;color:#286b51}details p{color:var(--muted);font-size:15px}.checklist{margin:28px 0 0;padding:20px;background:#e8f1e6;border-radius:17px}.checklist h2{font-size:20px;margin:0 0 8px}.checklist label{display:flex;align-items:flex-start;gap:10px;margin:8px 0;cursor:pointer}.checklist input{accent-color:#176f56;width:19px;height:19px;margin-top:5px;flex-shrink:0}.checklist input:checked+span{text-decoration:line-through;color:var(--muted)}footer{margin-top:24px;color:var(--muted);font-size:13px}footer a{display:inline-block;margin:3px 12px 3px 0}.status{font-size:13px;color:var(--green);min-height:1.4em;margin-top:0!important}.tag{display:inline-block;background:#e5f2dc;color:#30542d;border-radius:6px;padding:3px 7px;font-size:12px;font-weight:800;margin-left:7px}
 @media(max-width:480px){main{padding:0 14px 35px}.hero{margin-top:14px;padding:22px 18px;border-radius:18px}.step{padding:18px 15px}.step h2{font-size:19px}.os{grid-template-columns:1fr}.prompt-head{padding:8px}.prompt-text{padding:13px}.hero h1{font-size:34px}.hero-photo{margin-top:20px}header{padding:14px 16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+[hidden]{display:none!important}
+header{gap:12px;flex-wrap:wrap}
+.header-controls{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.lang-picker{display:inline-flex;gap:2px;align-items:center;background:#28483d;border:1px solid #719383;border-radius:10px;padding:3px;letter-spacing:0}
+.lang-picker button{background:transparent;color:#e6f1e6;border:0;min-height:37px;padding:6px 11px;font-size:14px;font-weight:700;border-radius:7px}
+.lang-picker button[aria-pressed="true"]{background:var(--lime);color:#18332e}
+html[lang="en"] body{word-break:normal}
+html[lang="en"] .hero h1{letter-spacing:-.045em}
+html[lang="en"] .step h2{letter-spacing:-.025em}
+@media(max-width:480px){header{gap:8px}header strong{font-size:12px}.header-controls{gap:7px}.header-guide{display:none}.lang-picker button{min-height:36px;padding:5px 9px}.hero h1{overflow-wrap:anywhere}}
 </style>
 </head>
 <body>
-<header><strong>TRAVEL TOOLKIT</strong><span>3분 실전 가이드</span></header>
-<main>
+<header><strong>TRAVEL TOOLKIT</strong><div class="header-controls"><span id="header-guide" class="header-guide">3분 실전 가이드</span><div class="lang-picker" role="group" aria-label="언어 / Language"><button id="lang-ko" type="button" lang="ko" aria-pressed="true">한국어</button><button id="lang-en" type="button" lang="en" aria-pressed="false">English</button></div></div></header>
+<main id="guide-ko" lang="ko">
 <section class="hero">
 <span class="eyebrow">OFFLINE TRAVEL MAP</span>
 <h1>AI로 나만의<br>오프라인 여행 지도 만들기</h1>
@@ -53,11 +64,111 @@
 <section class="checklist"><h2>출발 전 30초 체크</h2><label><input type="checkbox"><span>KML 핀과 경로를 PC에서 검토했다.</span></label><label><input type="checkbox"><span>스마트폰에 KML을 가져왔다.</span></label><label><input type="checkbox"><span>여행할 지역의 지도를 전부 다운로드했다.</span></label><label><input type="checkbox"><span>비행기 모드에서도 지도와 경로를 확인했다.</span></label></section>
 <footer><strong>공식 도움말</strong><br><a href="https://support.google.com/earth/answer/21955" target="_blank" rel="noopener">Earth Pro 설치</a><a href="https://organicmaps.app/ko/faq/bookmarks/how-to-import/" target="_blank" rel="noopener">Organic Maps 파일 가져오기</a><a href="https://help.openai.com/en/articles/8555545-uploading-files-and-audio-to-chatgpt" target="_blank" rel="noopener">ChatGPT 파일 기능</a><p>안전한 여행을 위해 출발 전에 지도와 경로를 직접 확인하세요.</p></footer>
 </main>
+<main id="guide-en" lang="en" hidden>
+<section class="hero">
+<span class="eyebrow">OFFLINE TRAVEL MAP</span>
+<h1>Create your own<br>offline travel map with AI</h1>
+<p>Plan your trip with ChatGPT, create a personalized map file, and save it on your phone.</p>
+<img class="hero-photo" id="hero-en" alt="A backpacker overlooking a green mountain gorge and a winding river. AI-generated image inspired by a reference photo." width="1774" height="887"><p class="photo-credit">AI-generated image inspired by a reference photo</p>
+<div class="tools"><span>ChatGPT</span><span>Google Earth Pro</span><span>Organic Maps</span></div>
+</section>
+<div class="note"><strong>The key idea:</strong> Save your KML file and download offline maps of your travel area before you leave. Even without internet access, GPS can show your current location alongside your planned route. KML stores map pins and route lines; the offline background map must be downloaded separately.</div>
+<div class="steps">
+<section class="step"><div class="step-title"><span class="num">01</span><h2>Install Google Earth Pro</h2></div><p>View your destinations and routes on a satellite map using your computer. Download the desktop version of Google Earth Pro below.</p><div class="links"><a class="linkbtn" href="https://www.google.com/earth/about/versions/" target="_blank" rel="noopener">Download Google Earth Pro for free</a></div></section>
+<section class="step"><div class="step-title"><span class="num">02</span><h2>Plan your route with ChatGPT</h2></div><p>In the same conversation, refine your destinations, dates, transport, accommodation, and exact pickup and drop-off locations. If you use public transport, ask <strong>which stop to go to, which bus number to take, and where to transfer or get off.</strong> Verified stop locations and route numbers can also be included in your KML file.</p><p class="micro">Example: Hanoi → Sapa → Ha Giang → Cao Bang. Ask for the exact place names and coordinates. Bus routes and timetables may change, so check the latest service information.</p>
+<div class="callout"><strong>TIP. Already booked your trip?</strong><br>Connect your email to ChatGPT so it can read flight, bus, and accommodation confirmations and plan around your actual bookings.</div>
+<p class="micro">In ChatGPT, go to Settings → Apps (or Plugins) → Connect Gmail. Availability depends on your account and environment. If you cannot connect it, paste the relevant details from your booking emails instead. <a href="https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt" target="_blank" rel="noopener">How to connect</a></p>
+<details><summary>Booking email prompt · Copy</summary><div class="prompt"><div class="prompt-head"><strong>Ready-to-copy prompt</strong><button class="primary" id="copy-bookings-en" type="button">Copy prompt</button></div><pre class="prompt-text" id="prompt-bookings-en">Find confirmation emails in my inbox for flights, buses, and accommodation related to my trip to [country or region] during [travel dates].
+
+• Account for the latest booking, amendment, and cancellation emails. Summarize only confirmed arrangements.
+• Check departure and arrival dates and local times, airport terminals, bus pickup and drop-off locations, accommodation addresses, and check-in and check-out times.
+• Build a day-by-day itinerary around confirmed bookings, allowing for travel time and reasonable buffers. For public transport, verify current service details and specify boarding stops, bus numbers, directions, transfers, drop-off stops, and times.
+• Flag any unverified information or scheduling conflicts separately.
+• Do not send emails or change bookings. Only read and summarize the information needed for my trip.</pre></div><p class="status" id="status-bookings-en" role="status" aria-live="polite"></p><p class="micro">Replace the text in brackets with your travel dates and destination. Do not include booking references or passport information on your map.</p></details>
+</section>
+<section class="step featured"><div class="step-title"><span class="num">03</span><h2>Create a KML file <span class="tag">KEY STEP</span></h2></div><p>Paste the following prompt into the ChatGPT conversation where you planned your trip.</p>
+<div class="prompt"><div class="prompt-head"><strong>Ready-to-copy prompt</strong><button class="primary" id="copy-en" type="button">Copy prompt</button></div><pre class="prompt-text" id="prompt-en">Turn the itinerary we have discussed so far into a KML file that I can open in Google Earth Pro and Organic Maps.
+
+• Mark destinations, accommodation, and transport pickup and drop-off locations with pins.
+• Organize folders and route lines by day. Include names, coordinates, visit times, and notes for each location.
+• Verify coordinates using online maps and official sources. Flag any unverified locations separately instead of guessing.
+• Only mark routes as actual routes when their road or trail coordinates are available. Otherwise, clearly label them as reference-only connecting lines.
+• Use standard KML Placemark, Point, and LineString elements for compatibility.
+• Generate a valid UTF-8 .kml file and give me a download link.</pre></div><p class="status" id="status-en" role="status" aria-live="polite"></p><div class="links"><a class="linkbtn" href="https://chatgpt.com/" target="_blank" rel="noopener">Open ChatGPT</a></div>
+<details><summary>Do I need special ChatGPT settings?</summary><p>If your version of ChatGPT can generate files, no extra settings or full access to your computer are required. File generation availability may depend on your account, model, and usage limits. If you cannot get a downloadable file, use the method below.</p><p>If you use tools that directly control your computer, allow only the access needed to save the file. Full access is not necessary.</p></details>
+<details><summary>What if there is no download link?</summary><p>Ask ChatGPT to “output the complete KML XML code in a code block.” Copy the code into a plain-text editor and save it as <strong>trip.kml</strong> using UTF-8 encoding. On Windows, select “All files” as the file type so that .txt is not appended to the filename.</p></details></section>
+<section class="step"><div class="step-title"><span class="num">04</span><h2>Review the route on your computer</h2></div><ol><li>In Google Earth Pro, select <strong>File → Open</strong> and open your KML file.</li><li>Zoom in to check whether pins and lines match actual roads or trails.</li><li>If you find errors or change your itinerary, ask ChatGPT for a revised KML.</li></ol><div class="callout">A line on a map does not guarantee that the route is passable. Especially in remote areas, check road conditions and access separately.</div></section>
+<section class="step featured"><div class="step-title"><span class="num">05</span><h2>Save your map offline on your phone <span class="tag">KEY STEP</span></h2></div><p>Install <strong>Organic Maps</strong>, a free offline map app.</p><div class="links"><a class="linkbtn" href="https://organicmaps.app/" target="_blank" rel="noopener">Install Organic Maps (Android / iOS)</a></div><ol><li>Send the KML file to your phone via messaging, email, or cloud storage, and download it.</li><li>Tap the KML file in your phone's Files app or open the Share menu.</li></ol><div class="os"><div><strong>Android</strong>Open with Organic Maps</div><div><strong>iPhone / iPad</strong>Share → Import into Organic Maps</div></div><p>Open the <strong>Bookmarks and Tracks</strong> menu in the app to view your imported route.</p><div class="callout"><strong>Essential:</strong> Search for or zoom into your destination and download the region's map over Wi-Fi in advance. Download maps for every region you will travel through.</div><p>Finally, switch to airplane mode and check that your maps, pins, route lines, and current location are visible.</p><details><summary>Organic Maps is not in the app list</summary><p>In Organic Maps, tap the star-shaped Bookmarks and Tracks button. Choose “Import bookmarks and tracks” and select the folder where your KML file is stored.</p><a href="https://organicmaps.app/faq/bookmarks/how-to-import/" target="_blank" rel="noopener">Official import guide</a></details><details><summary>Will the app navigate along my exact KML route?</summary><p>KML displays pins and tracks; it is not automatic turn-by-turn navigation. Start navigation separately using Organic Maps' routing feature. Route colors and folder display may vary between apps.</p></details></section>
+</div>
+<section class="checklist"><h2>30-second pre-trip checklist</h2><label><input type="checkbox"><span>I reviewed the KML pins and routes on my computer.</span></label><label><input type="checkbox"><span>I imported the KML file to my phone.</span></label><label><input type="checkbox"><span>I downloaded maps for every region I will visit.</span></label><label><input type="checkbox"><span>I checked the maps and routes in airplane mode.</span></label></section>
+<footer><strong>Official help</strong><br><a href="https://support.google.com/earth/answer/21955?hl=en" target="_blank" rel="noopener">Install Earth Pro</a><a href="https://organicmaps.app/faq/bookmarks/how-to-import/" target="_blank" rel="noopener">Import files into Organic Maps</a><a href="https://help.openai.com/en/articles/8555545-uploading-files-and-audio-to-chatgpt" target="_blank" rel="noopener">ChatGPT file features</a><p>For a safer trip, check your maps and routes yourself before departure.</p></footer>
+</main>
 <script>
-const copy=document.getElementById('copy'),prompt=document.getElementById('prompt'),status=document.getElementById('status');
-copy.addEventListener('click',async()=>{try{if(!navigator.clipboard)throw Error();await navigator.clipboard.writeText(prompt.textContent);status.textContent='복사했어요! 여행 계획을 논의한 GPT 대화에 붙여 넣으세요.';copy.textContent='복사 완료';}catch{const range=document.createRange();range.selectNodeContents(prompt);const selection=window.getSelection();selection.removeAllRanges();selection.addRange(range);status.textContent='프롬프트를 선택했어요. 직접 복사해 주세요.';}});
-const bookCopy=document.getElementById('copy-bookings'),bookPrompt=document.getElementById('prompt-bookings'),bookStatus=document.getElementById('status-bookings');
-bookCopy.addEventListener('click',async()=>{try{if(!navigator.clipboard)throw Error();await navigator.clipboard.writeText(bookPrompt.textContent);bookStatus.textContent='복사했어요! 여행 기간과 목적지를 바꿔 사용하세요.';bookCopy.textContent='복사 완료';}catch{const range=document.createRange();range.selectNodeContents(bookPrompt);const selection=window.getSelection();selection.removeAllRanges();selection.addRange(range);bookStatus.textContent='프롬프트를 선택했어요. 직접 복사해 주세요.';}});
+(() => {
+  const copyMessages = {
+    ko: {button:'프롬프트 복사',done:'복사 완료',main:'복사했어요! 여행 계획을 논의한 GPT 대화에 붙여 넣으세요.',book:'복사했어요! 여행 기간과 목적지를 바꿔 사용하세요.',fallback:'프롬프트를 선택했어요. 직접 복사해 주세요.'},
+    en: {button:'Copy prompt',done:'Copied',main:'Copied! Paste this into the ChatGPT conversation where you planned your trip.',book:'Copied! Replace the travel dates and destination before using it.',fallback:'Prompt selected. Please copy it manually.'}
+  };
+  const titles = {ko:'AI로 나만의 오프라인 여행 지도 만들기 | Travel Toolkit',en:'Create your own offline travel map with AI | Travel Toolkit'};
+  const descriptions = {ko:'ChatGPT와 Google Earth Pro, Organic Maps로 만드는 오프라인 여행 지도. 복사해서 쓰는 KML 프롬프트 포함.',en:'Create an offline travel map with ChatGPT, Google Earth Pro and Organic Maps. Includes ready-to-copy KML prompts.'};
+  const guide = {ko:document.getElementById('guide-ko'),en:document.getElementById('guide-en')};
+  const enHero = document.getElementById('hero-en');
+  enHero.src = guide.ko.querySelector('.hero-photo').src;
+  let active = 'ko';
+  const getInitial = () => {
+    const requested = new URLSearchParams(location.search).get('lang');
+    if (requested === 'en' || requested === 'ko') return requested;
+    return (navigator.language || 'ko').toLowerCase().startsWith('ko') ? 'ko' : 'en';
+  };
+  function setLanguage(lang, updateURL) {
+    if (!(lang in guide)) return;
+    active = lang;
+    document.documentElement.lang = lang;
+    document.title=titles[lang];
+    document.querySelector('meta[name="description"]').content=descriptions[lang];
+    document.getElementById('header-guide').textContent=lang==='ko'?'3분 실전 가이드':'3-minute practical guide';
+    for (const key of ['ko','en']) {
+      guide[key].hidden=key!==lang;
+      document.getElementById('lang-'+key).setAttribute('aria-pressed',String(key===lang));
+    }
+    if(updateURL) {
+      const url = new URL(location.href);
+      url.searchParams.set('lang',lang);
+      history.replaceState(null,'',url);
+    }
+  }
+  for (const lang of ['ko','en']) {
+    const suffix=lang==='en'?'-en':'';
+    document.getElementById('lang-'+lang).addEventListener('click',()=>setLanguage(lang,true));
+    for (const booking of [false,true]) {
+      const type=booking?'-bookings':'';
+      const button=document.getElementById('copy'+type+suffix);
+      const prompt=document.getElementById('prompt'+type+suffix);
+      const status=document.getElementById('status'+type+suffix);
+      const message=copyMessages[lang];
+      button.addEventListener('click',async()=>{
+        try {
+          if(!navigator.clipboard) throw Error();
+          await navigator.clipboard.writeText(prompt.textContent);
+          status.textContent=booking?message.book:message.main;
+          button.textContent=message.done;
+        } catch {
+          const range=document.createRange();
+          range.selectNodeContents(prompt);
+          const selection=window.getSelection();
+          selection.removeAllRanges();
+          selection.addRange(range);
+          status.textContent=message.fallback;
+        }
+      });
+    }
+    const boxes=guide[lang].querySelectorAll('.checklist input');
+    const other=guide[lang==='ko'?'en':'ko'].querySelectorAll('.checklist input');
+    boxes.forEach((box,i)=>box.addEventListener('change',()=>{other[i].checked=box.checked;}));
+  }
+  setLanguage(getInitial(),false);
+  window.addEventListener('popstate',()=>setLanguage(getInitial(),false));
+})();
 </script>
 </body>
 </html>
